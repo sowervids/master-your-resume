@@ -1,0 +1,23 @@
+# User's personal resume stays local
+resume/*
+!resume/README.md
+!resume/.gitkeep
+
+# User's personal progress stays local
+state/*
+!state/README.md
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python / node just in case anyone adds tooling
+__pycache__/
+*.pyc
+node_modules/
+.env

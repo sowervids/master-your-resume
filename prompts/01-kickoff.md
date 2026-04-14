@@ -1,0 +1,1 @@
+Let's (re)run the kickoff interview. Please ignore anything already in `state/profile.md` and start fresh. Ask me one or two questions at a time, not a wall. Cover: background, target roles, motivation, constraints and timeline, self-assessed strengths and weaknesses, and target companies or role tiers. When we're done, overwrite `state/profile.md` with my updated answers.

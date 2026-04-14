@@ -1,0 +1,1 @@
+Please re-read whatever is in `resume/` and give me an updated honest review. Write it to `state/resume-review.md`, replacing the previous version. Cover coherence, clarity of persona, weaknesses, defensibility of every technical claim, strongest parts, and concrete before-and-after rewrites for the weakest bullets. Do not flatter. If the resume is worse than last time, say so.
